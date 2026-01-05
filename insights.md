@@ -1,0 +1,4 @@
+- Monthly revenue shows steady growth with seasonal spikes.
+- Top 20% of customers contribute a majority of total revenue.
+- Several customers show inactivity beyond 90 days, indicating churn risk.
+- Certain products generate high revenue but low repeat purchases.
